@@ -52,6 +52,6 @@ After reorganising your music directory structure, use Path Repair to update all
 
 > 📸 *[Path repair screenshot — coming soon]*
 
-::: warning
+> ⚠️ **Warning**
 Path Repair performs a bulk database update. Always verify the preview before confirming.
-:::
+

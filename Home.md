@@ -1,6 +1,6 @@
 # Music Tagger Wiki
 
-> Full documentation: https://fanszoro.github.io/music-tagger/
+> Full documentation site: https://fanszoro.github.io/music-tagger/
 
 ## English
 - [Getting Started](Getting-Started)

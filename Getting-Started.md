@@ -37,9 +37,9 @@ SCAN_WORKER_THREADS=8
 MUSIC_DIR=/path/to/your/music
 ```
 
-::: warning
+> ⚠️ **Warning**
 If exposing to the public internet, ensure `POSTGRES_PASSWORD` and `SECRET_KEY` are adequately changed.
-:::
+
 
 ## 2. Create the Docker Compose File
 
@@ -95,5 +95,5 @@ Once running, open `http://YOUR_SERVER_IP:8000` in your browser.
 
 ## Next Steps
 
-- Browse [Feature Highlights](/features/themes) to explore what Music Tagger can do.
+- Browse [Feature Highlights](Feature-Themes) to explore what Music Tagger can do.
 - Pull fresh Docker images after each release: `docker compose pull && docker compose up -d`
